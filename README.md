@@ -2,6 +2,12 @@
 
 **Bersama, kita lebih kuat.**
 
+## ⬇️ Unduh APK
+
+https://github.com/muhamadkalam4-cloud/muse-multy/releases/download/v2.6/MUSE-MULTY-v2.6.apk
+
+Versi terbaru selalu ada di halaman Releases.
+
 MUSE MULTY adalah aplikasi Android untuk menampung banyak akun AI sebagai
 **Staff Tim** dalam satu tempat. Setiap staff memiliki **sesi login terpisah**
 yang tetap tersimpan di perangkat, sehingga pengguna cukup mengetuk kartu staff
